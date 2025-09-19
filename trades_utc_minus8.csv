@@ -1,0 +1,1162 @@
+id,received_at,executed_at,action,symbol,qty_requested,qty_executed,order_type,leverage,position_side,reduce_only,status,error,order_json,raw_request,received_at_utc_minus_8,executed_at_utc_minus_8
+1,2025-09-18T16:39:55.019028+-00:00,2025-09-18T16:39:56.237439+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:39:55.019028-07:00,2025-09-18T09:39:56.237439-07:00
+2,2025-09-18T16:40:02.710699+-00:00,2025-09-18T16:40:03.116201+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:40:02.710699-07:00,2025-09-18T09:40:03.116201-07:00
+3,2025-09-18T16:40:03.138825+-00:00,2025-09-18T16:40:03.941335+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654455969, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""oI1Hg5tOGveyz3VVOnoyG4"", ""price"": ""0.00"", ""avgPrice"": ""117653.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.65340"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758213604461}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:40:03.138825-07:00,2025-09-18T09:40:03.941335-07:00
+4,2025-09-18T16:40:08.777975+-00:00,2025-09-18T16:40:09.513263+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:40:08.777975-07:00,2025-09-18T09:40:09.513263-07:00
+5,2025-09-18T16:40:15.201968+-00:00,2025-09-18T16:40:15.462136+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:40:15.201968-07:00,2025-09-18T09:40:15.462136-07:00
+6,2025-09-18T16:40:32.244040+-00:00,2025-09-18T16:40:33.978318+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654456552, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""o8F5yZA8vB0zhqu0Q1Qwtl"", ""price"": ""0.00"", ""avgPrice"": ""117645.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.64590"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758213634490}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:40:32.244040-07:00,2025-09-18T09:40:33.978318-07:00
+7,2025-09-18T16:40:37.132568+-00:00,2025-09-18T16:40:38.332927+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654456620, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""2SFzCs4CpDPxPJfm5Dx4aV"", ""price"": ""0.00"", ""avgPrice"": ""117632.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.63270"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758213638851}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:40:37.132568-07:00,2025-09-18T09:40:38.332927-07:00
+8,2025-09-18T16:41:05.294233+-00:00,2025-09-18T16:41:06.729998+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654457208, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""HfOLToqZ8Q5Nm8IUWL2vb1"", ""price"": ""0.00"", ""avgPrice"": ""117692.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.69280"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758213667250}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:41:05.294233-07:00,2025-09-18T09:41:06.729998-07:00
+9,2025-09-18T16:41:40.953691+-00:00,2025-09-18T16:41:41.638074+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:41:40.953691-07:00,2025-09-18T09:41:41.638074-07:00
+10,2025-09-18T16:41:47.232211+-00:00,2025-09-18T16:41:47.916290+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:41:47.232211-07:00,2025-09-18T09:41:47.916290-07:00
+11,2025-09-18T16:41:53.615017+-00:00,2025-09-18T16:41:53.851285+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:41:53.615017-07:00,2025-09-18T09:41:53.851285-07:00
+12,2025-09-18T16:41:59.515226+-00:00,2025-09-18T16:42:00.197193+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:41:59.515226-07:00,2025-09-18T09:42:00.197193-07:00
+13,2025-09-18T16:43:10.135369+-00:00,2025-09-18T16:43:11.557808+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654459543, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""jwLiGgBx2bidQuCA4iVBh1"", ""price"": ""0.00"", ""avgPrice"": ""117680.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.68090"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758213792076}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:43:10.135369-07:00,2025-09-18T09:43:11.557808-07:00
+14,2025-09-18T16:43:29.757779+-00:00,2025-09-18T16:43:30.913269+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654459991, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""DO5pVdxWvKT1lZ3L2USmbm"", ""price"": ""0.00"", ""avgPrice"": ""117703.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.70390"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758213811427}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:43:29.757779-07:00,2025-09-18T09:43:30.913269-07:00
+15,2025-09-18T16:43:47.668168+-00:00,2025-09-18T16:43:48.352360+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:43:47.668168-07:00,2025-09-18T09:43:48.352360-07:00
+16,2025-09-18T16:43:53.977619+-00:00,2025-09-18T16:43:54.690078+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:43:53.977619-07:00,2025-09-18T09:43:54.690078-07:00
+17,2025-09-18T16:44:00.377785+-00:00,2025-09-18T16:44:01.071046+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:44:00.377785-07:00,2025-09-18T09:44:01.071046-07:00
+18,2025-09-18T16:44:06.417166+-00:00,2025-09-18T16:44:08.190303+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654460638, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""cIkYqrAZ4YkBPLaOtzzbL9"", ""price"": ""0.00"", ""avgPrice"": ""117695.00000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.69500"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758213848712}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:44:06.417166-07:00,2025-09-18T09:44:08.190303-07:00
+19,2025-09-18T16:44:08.194022+-00:00,2025-09-18T16:44:08.922204+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:44:08.194022-07:00,2025-09-18T09:44:08.922204-07:00
+20,2025-09-18T16:44:24.062318+-00:00,2025-09-18T16:44:24.767475+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:44:24.062318-07:00,2025-09-18T09:44:24.767475-07:00
+21,2025-09-18T16:44:30.496911+-00:00,2025-09-18T16:44:30.961523+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:44:30.496911-07:00,2025-09-18T09:44:30.961523-07:00
+22,2025-09-18T16:44:36.681825+-00:00,2025-09-18T16:44:37.473968+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:44:36.681825-07:00,2025-09-18T09:44:37.473968-07:00
+23,2025-09-18T16:44:39.424697+-00:00,2025-09-18T16:44:41.226139+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654460944, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""XFDpTyVM6uAGnFgmEWZzbJ"", ""price"": ""0.00"", ""avgPrice"": ""117712.50000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.71250"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758213881734}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:44:39.424697-07:00,2025-09-18T09:44:41.226139-07:00
+24,2025-09-18T16:44:43.097866+-00:00,2025-09-18T16:44:43.489677+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:44:43.097866-07:00,2025-09-18T09:44:43.489677-07:00
+25,2025-09-18T16:44:43.494048+-00:00,2025-09-18T16:44:44.590693+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654460976, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""sCqaATylJnlhYuTJhBQEpW"", ""price"": ""0.00"", ""avgPrice"": ""117704.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.70480"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758213885109}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:44:43.494048-07:00,2025-09-18T09:44:44.590693-07:00
+26,2025-09-18T16:45:06.878706+-00:00,2025-09-18T16:45:08.424620+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654461374, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""5gyI9vKVomwG23eOBjOqAo"", ""price"": ""0.00"", ""avgPrice"": ""117713.10000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.71310"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758213908908}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:45:06.878706-07:00,2025-09-18T09:45:08.424620-07:00
+27,2025-09-18T16:45:42.526968+-00:00,2025-09-18T16:45:43.338068+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654462042, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""ohREpYsMcFxWGHliRF2wLp"", ""price"": ""0.00"", ""avgPrice"": ""117705.00000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.70500"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758213943860}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:45:42.526968-07:00,2025-09-18T09:45:43.338068-07:00
+28,2025-09-18T16:46:06.853337+-00:00,2025-09-18T16:46:08.579095+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654462470, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""uzosfdaioiIjgAXOTBe57X"", ""price"": ""0.00"", ""avgPrice"": ""117721.10000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.72110"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758213969097}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:46:06.853337-07:00,2025-09-18T09:46:08.579095-07:00
+29,2025-09-18T16:46:28.352752+-00:00,2025-09-18T16:46:29.935206+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654462861, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""UcjhWJCqX44rpWu1LSTS3R"", ""price"": ""0.00"", ""avgPrice"": ""117714.20000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.71420"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758213990447}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:46:28.352752-07:00,2025-09-18T09:46:29.935206-07:00
+30,2025-09-18T16:47:24.255087+-00:00,2025-09-18T16:47:25.071573+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654463814, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""jDOhBeCmiOtsozQHxIzszd"", ""price"": ""0.00"", ""avgPrice"": ""117722.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.72270"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214045584}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:47:24.255087-07:00,2025-09-18T09:47:25.071573-07:00
+31,2025-09-18T16:47:43.755319+-00:00,2025-09-18T16:47:45.150008+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654464179, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""tW3gSFPJajO9IrH4tM5nH4"", ""price"": ""0.00"", ""avgPrice"": ""117698.10000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.69810"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214065672}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:47:43.755319-07:00,2025-09-18T09:47:45.150008-07:00
+32,2025-09-18T16:48:19.174940+-00:00,2025-09-18T16:48:19.559626+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:48:19.174940-07:00,2025-09-18T09:48:19.559626-07:00
+33,2025-09-18T16:48:25.219587+-00:00,2025-09-18T16:48:25.609455+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:48:25.219587-07:00,2025-09-18T09:48:25.609455-07:00
+34,2025-09-18T16:48:31.201228+-00:00,2025-09-18T16:48:31.593328+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:48:31.201228-07:00,2025-09-18T09:48:31.593328-07:00
+35,2025-09-18T16:48:37.226879+-00:00,2025-09-18T16:48:37.899801+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:48:37.226879-07:00,2025-09-18T09:48:37.899801-07:00
+36,2025-09-18T16:49:08.473425+-00:00,2025-09-18T16:49:09.166607+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:49:08.473425-07:00,2025-09-18T09:49:09.166607-07:00
+37,2025-09-18T16:49:09.541033+-00:00,2025-09-18T16:49:11.248622+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654465792, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""4Fw92JTcTs699sdipWZCWX"", ""price"": ""0.00"", ""avgPrice"": ""117681.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.68170"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214151771}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:49:09.541033-07:00,2025-09-18T09:49:11.248622-07:00
+38,2025-09-18T16:49:14.824364+-00:00,2025-09-18T16:49:15.558366+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:49:14.824364-07:00,2025-09-18T09:49:15.558366-07:00
+39,2025-09-18T16:49:21.228448+-00:00,2025-09-18T16:49:21.653548+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:49:21.228448-07:00,2025-09-18T09:49:21.653548-07:00
+40,2025-09-18T16:49:27.268468+-00:00,2025-09-18T16:49:27.985385+-00:00,buy,CL1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: CL1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""CL1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T09:49:27.268468-07:00,2025-09-18T09:49:27.985385-07:00
+41,2025-09-18T16:50:06.324380+-00:00,2025-09-18T16:50:07.745624+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654466816, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""l9qhx0cd1fBYdUvehCe3bW"", ""price"": ""0.00"", ""avgPrice"": ""117623.20000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.62320"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214208264}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:50:06.324380-07:00,2025-09-18T09:50:07.745624-07:00
+42,2025-09-18T16:50:07.750404+-00:00,2025-09-18T16:50:09.515707+-00:00,sell,BTCUSDT,2.0,,market,,,,error,400: Binance API error: APIError(code=-2019): Margin is insufficient.,,Test Strategy: order sell @ 2 filled on BTCUSDT.P. New strategy position is -1,2025-09-18T09:50:07.750404-07:00,2025-09-18T09:50:09.515707-07:00
+43,2025-09-18T16:50:15.108100+-00:00,2025-09-18T16:50:16.864309+-00:00,sell,BTCUSDT,2.0,,market,,,,error,400: Binance API error: APIError(code=-2019): Margin is insufficient.,,Test Strategy: order sell @ 2 filled on BTCUSDT.P. New strategy position is -1,2025-09-18T09:50:15.108100-07:00,2025-09-18T09:50:16.864309-07:00
+44,2025-09-18T16:50:22.554951+-00:00,2025-09-18T16:50:24.277529+-00:00,sell,BTCUSDT,2.0,,market,,,,error,400: Binance API error: APIError(code=-2019): Margin is insufficient.,,Test Strategy: order sell @ 2 filled on BTCUSDT.P. New strategy position is -1,2025-09-18T09:50:22.554951-07:00,2025-09-18T09:50:24.277529-07:00
+45,2025-09-18T16:50:29.948981+-00:00,2025-09-18T16:50:31.435479+-00:00,sell,BTCUSDT,2.0,,market,,,,error,400: Binance API error: APIError(code=-2019): Margin is insufficient.,,Test Strategy: order sell @ 2 filled on BTCUSDT.P. New strategy position is -1,2025-09-18T09:50:29.948981-07:00,2025-09-18T09:50:31.435479-07:00
+46,2025-09-18T16:50:37.233973+-00:00,2025-09-18T16:50:38.655120+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654467421, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""t0fvD3jaXuHBSg7cNwHdMP"", ""price"": ""0.00"", ""avgPrice"": ""117722.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.72270"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214239169}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:50:37.233973-07:00,2025-09-18T09:50:38.655120-07:00
+47,2025-09-18T16:50:43.697657+-00:00,2025-09-18T16:50:45.103788+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654467511, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""e1N3yaJNZEA5MPCpQw794k"", ""price"": ""0.00"", ""avgPrice"": ""117619.60000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.61960"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214245627}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:50:43.697657-07:00,2025-09-18T09:50:45.103788-07:00
+48,2025-09-18T16:51:11.251793+-00:00,2025-09-18T16:51:12.739647+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654468035, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""CJURxWIlEdvljJ97H9WdF7"", ""price"": ""0.00"", ""avgPrice"": ""117722.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.72270"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214273260}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:51:11.251793-07:00,2025-09-18T09:51:12.739647-07:00
+49,2025-09-18T16:51:12.743652+-00:00,2025-09-18T16:51:13.861608+-00:00,buy,BTCUSDT,2.0,,market,,,,error,400: Binance API error: APIError(code=-2019): Margin is insufficient.,,Test Strategy: order buy @ 2 filled on BTCUSDT.P. New strategy position is 1,2025-09-18T09:51:12.743652-07:00,2025-09-18T09:51:13.861608-07:00
+50,2025-09-18T16:51:22.083628+-00:00,2025-09-18T16:51:23.856222+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654468235, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""PUGEnpFL6b8z5VdbbPGkzH"", ""price"": ""0.00"", ""avgPrice"": ""117611.20000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.61120"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214284370}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:51:22.083628-07:00,2025-09-18T09:51:23.856222-07:00
+51,2025-09-18T16:51:42.637264+-00:00,2025-09-18T16:51:43.741979+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654468599, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""3bsHRpb5WfRA9BbYlp024L"", ""price"": ""0.00"", ""avgPrice"": ""117722.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.72280"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214304256}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:51:42.637264-07:00,2025-09-18T09:51:43.741979-07:00
+52,2025-09-18T16:52:51.641637+-00:00,2025-09-18T16:52:53.049555+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654469878, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""uAErBsxsrNJbml7soY6IPF"", ""price"": ""0.00"", ""avgPrice"": ""117600.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.60080"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214373572}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:52:51.641637-07:00,2025-09-18T09:52:53.049555-07:00
+53,2025-09-18T16:54:21.623789+-00:00,2025-09-18T16:54:23.078660+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654471477, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""qv5AL171vkdaVfBz0uGVRX"", ""price"": ""0.00"", ""avgPrice"": ""117600.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.60040"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214463601}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:54:21.623789-07:00,2025-09-18T09:54:23.078660-07:00
+54,2025-09-18T16:55:05.258900+-00:00,2025-09-18T16:55:06.987654+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654472319, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""P0Q4K8iw1joF9KnkPnrUjT"", ""price"": ""0.00"", ""avgPrice"": ""117584.20000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.58420"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214507510}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:55:05.258900-07:00,2025-09-18T09:55:06.987654-07:00
+55,2025-09-18T16:55:25.317287+-00:00,2025-09-18T16:55:26.727892+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654472709, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""IVlFRVXLLTNXDwV8FYtzQ1"", ""price"": ""0.00"", ""avgPrice"": ""117600.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.60040"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214527252}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:55:25.317287-07:00,2025-09-18T09:55:26.727892-07:00
+56,2025-09-18T16:55:52.381076+-00:00,2025-09-18T16:55:54.136198+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654472988, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""iQKd6ye0ZZdtWxmkeUG7qN"", ""price"": ""0.00"", ""avgPrice"": ""117579.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.57980"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214554624}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:55:52.381076-07:00,2025-09-18T09:55:54.136198-07:00
+57,2025-09-18T16:57:11.322709+-00:00,2025-09-18T16:57:13.120768+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654474414, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""QnBfPOyNjAG6SWJ5jWEAQf"", ""price"": ""0.00"", ""avgPrice"": ""117600.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.60040"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214633624}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:57:11.322709-07:00,2025-09-18T09:57:13.120768-07:00
+58,2025-09-18T16:57:54.449471+-00:00,2025-09-18T16:57:55.855588+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654475177, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""meXWIslRN74BQs95d3i7vA"", ""price"": ""0.00"", ""avgPrice"": ""117540.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.54080"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214676379}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:57:54.449471-07:00,2025-09-18T09:57:55.855588-07:00
+59,2025-09-18T16:58:29.653043+-00:00,2025-09-18T16:58:31.146147+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654475793, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""5ygmSir8tSS4ItStuZZd1w"", ""price"": ""0.00"", ""avgPrice"": ""117600.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.60040"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214711664}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:58:29.653043-07:00,2025-09-18T09:58:31.146147-07:00
+60,2025-09-18T16:58:31.150406+-00:00,2025-09-18T16:58:31.992748+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654475822, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""QGaW6cGGxPHzevEH9PIYxF"", ""price"": ""0.00"", ""avgPrice"": ""117523.50000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.52350"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214712510}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:58:31.150406-07:00,2025-09-18T09:58:31.992748-07:00
+61,2025-09-18T16:58:52.277754+-00:00,2025-09-18T16:58:54.112297+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654476197, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""IzKHEV8cQoC0wciXLfxqG2"", ""price"": ""0.00"", ""avgPrice"": ""117591.60000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.59160"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214734544}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:58:52.277754-07:00,2025-09-18T09:58:54.112297-07:00
+62,2025-09-18T16:59:43.514048+-00:00,2025-09-18T16:59:45.259600+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654476631, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""j349cEAWL9VR23HeJfZCB3"", ""price"": ""0.00"", ""avgPrice"": ""117514.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.51490"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214785776}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T09:59:43.514048-07:00,2025-09-18T09:59:45.259600-07:00
+63,2025-09-18T17:00:26.640613+-00:00,2025-09-18T17:00:28.422858+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654477416, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""tSrTTr0zl1iZc27uqkjVIO"", ""price"": ""0.00"", ""avgPrice"": ""117518.50000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.51850"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214828940}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:00:26.640613-07:00,2025-09-18T10:00:28.422858-07:00
+64,2025-09-18T17:00:33.149227+-00:00,2025-09-18T17:00:34.696121+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654477550, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""qSQekzxrhyEtRaJuQG6beO"", ""price"": ""0.00"", ""avgPrice"": ""117510.00000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.51000"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214835175}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:00:33.149227-07:00,2025-09-18T10:00:34.696121-07:00
+65,2025-09-18T17:00:53.260650+-00:00,2025-09-18T17:00:54.400569+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654477889, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""SEC5sDDEwGUKaXHLjLxQ3B"", ""price"": ""0.00"", ""avgPrice"": ""117518.50000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.51850"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214854910}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:00:53.260650-07:00,2025-09-18T10:00:54.400569-07:00
+66,2025-09-18T17:01:21.147997+-00:00,2025-09-18T17:01:22.957621+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654478049, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""myAQWIatCNl35JxCZKidsn"", ""price"": ""0.00"", ""avgPrice"": ""117520.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.52070"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214883483}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:01:21.147997-07:00,2025-09-18T10:01:22.957621-07:00
+67,2025-09-18T17:01:36.671328+-00:00,2025-09-18T17:01:37.761024+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654478202, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""EOdWtSLkkQdvWYLFXcFwJ6"", ""price"": ""0.00"", ""avgPrice"": ""117702.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.70290"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214898288}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:01:36.671328-07:00,2025-09-18T10:01:37.761024-07:00
+68,2025-09-18T17:02:04.301832+-00:00,2025-09-18T17:02:05.606819+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654478386, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""bJMBmed4lJJ80sH9GkTTBi"", ""price"": ""0.00"", ""avgPrice"": ""117539.20000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.53920"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214926132}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:02:04.301832-07:00,2025-09-18T10:02:05.606819-07:00
+69,2025-09-18T17:02:26.290217+-00:00,2025-09-18T17:02:27.704680+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654478782, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""yY8H77GILnCc8PaUoBAvZq"", ""price"": ""0.00"", ""avgPrice"": ""117550.00000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.55000"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214948224}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:02:26.290217-07:00,2025-09-18T10:02:27.704680-07:00
+70,2025-09-18T17:02:39.648956+-00:00,2025-09-18T17:02:41.382758+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654479032, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""NtNRQhVRgBvtgsR2pZIsHP"", ""price"": ""0.00"", ""avgPrice"": ""117530.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.53080"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758214961907}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:02:39.648956-07:00,2025-09-18T10:02:41.382758-07:00
+71,2025-09-18T17:05:26.206320+-00:00,2025-09-18T17:05:27.877206+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654482248, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""wBl886iyOpiUUGsfnLejft"", ""price"": ""0.00"", ""avgPrice"": ""117490.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.49070"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215128368}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:05:26.206320-07:00,2025-09-18T10:05:27.877206-07:00
+72,2025-09-18T17:05:55.495695+-00:00,2025-09-18T17:05:56.572156+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654482663, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""7C3DfZEUrJ8i8juFyf01ac"", ""price"": ""0.00"", ""avgPrice"": ""117538.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.53870"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215157100}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:05:55.495695-07:00,2025-09-18T10:05:56.572156-07:00
+73,2025-09-18T17:06:09.425918+-00:00,2025-09-18T17:06:10.861432+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654482913, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""xUY7EJ4KO1HIErM1jA6sG0"", ""price"": ""0.00"", ""avgPrice"": ""117671.10000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.67110"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215171384}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:06:09.425918-07:00,2025-09-18T10:06:10.861432-07:00
+74,2025-09-18T17:06:25.190305+-00:00,2025-09-18T17:06:26.557590+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654482991, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""WOFfyh4b657IB7uTBhZ6cA"", ""price"": ""0.00"", ""avgPrice"": ""117538.10000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.53810"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215187075}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:06:25.190305-07:00,2025-09-18T10:06:26.557590-07:00
+75,2025-09-18T17:06:52.290924+-00:00,2025-09-18T17:06:53.836076+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654483102, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""a76JsSTHJohbrSVcyX4AWd"", ""price"": ""0.00"", ""avgPrice"": ""117671.10000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.67110"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215214359}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:06:52.290924-07:00,2025-09-18T10:06:53.836076-07:00
+76,2025-09-18T17:07:07.206080+-00:00,2025-09-18T17:07:08.974308+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654483184, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""olqhjGrS8zFy0UsVlq2Mua"", ""price"": ""0.00"", ""avgPrice"": ""117392.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.39240"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215229491}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:07:07.206080-07:00,2025-09-18T10:07:08.974308-07:00
+77,2025-09-18T17:07:27.412803+-00:00,2025-09-18T17:07:29.108177+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654483278, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""vOUgF2sl1n7cD4r8Ky5Akj"", ""price"": ""0.00"", ""avgPrice"": ""117721.00000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.72100"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215249630}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:07:27.412803-07:00,2025-09-18T10:07:29.108177-07:00
+78,2025-09-18T17:07:34.494125+-00:00,2025-09-18T17:07:35.935740+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654483295, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""WVflUGUgNhhFwRJ5tEWLxt"", ""price"": ""0.00"", ""avgPrice"": ""117421.10000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.42110"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215256463}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:07:34.494125-07:00,2025-09-18T10:07:35.935740-07:00
+79,2025-09-18T17:08:02.132882+-00:00,2025-09-18T17:08:03.546250+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654483431, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""JX6EOPRf3Cuy7px9vGhy2n"", ""price"": ""0.00"", ""avgPrice"": ""117658.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.65890"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215284073}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:08:02.132882-07:00,2025-09-18T10:08:03.546250-07:00
+80,2025-09-18T17:08:42.225673+-00:00,2025-09-18T17:08:43.981629+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654483827, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""iU1intgLZAXhRYHEe1WMTe"", ""price"": ""0.00"", ""avgPrice"": ""117513.60000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.51360"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215324484}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:08:42.225673-07:00,2025-09-18T10:08:43.981629-07:00
+81,2025-09-18T17:09:14.186123+-00:00,2025-09-18T17:09:15.602020+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654484001, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""dYKPPrd5rBqHincdjwCnIM"", ""price"": ""0.00"", ""avgPrice"": ""117502.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.50290"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215356127}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:09:14.186123-07:00,2025-09-18T10:09:15.602020-07:00
+82,2025-09-18T17:10:04.164912+-00:00,2025-09-18T17:10:05.576246+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654484936, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""K1MdIzrizXHSO0Z4TM61JK"", ""price"": ""0.00"", ""avgPrice"": ""117302.60000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.30260"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215406094}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:10:04.164912-07:00,2025-09-18T10:10:05.576246-07:00
+83,2025-09-18T17:10:30.630213+-00:00,2025-09-18T17:10:31.859946+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654485487, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""qIHtpLzqkA8Ul0EpDgz83G"", ""price"": ""0.00"", ""avgPrice"": ""117521.20000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.52120"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215432373}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:10:30.630213-07:00,2025-09-18T10:10:31.859946-07:00
+84,2025-09-18T17:10:57.000029+-00:00,2025-09-18T17:10:58.259441+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654485953, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""KAl9PeFc9GhXgbLmECsbbL"", ""price"": ""0.00"", ""avgPrice"": ""117518.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.51890"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215458774}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:10:57.000029-07:00,2025-09-18T10:10:58.259441-07:00
+85,2025-09-18T17:11:06.541458+-00:00,2025-09-18T17:11:08.235484+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654486133, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""eRAZlXrx5DjtVS6U3eiVXn"", ""price"": ""0.00"", ""avgPrice"": ""117536.50000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.53650"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215468762}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:11:06.541458-07:00,2025-09-18T10:11:08.235484-07:00
+86,2025-09-18T17:11:37.576537+-00:00,2025-09-18T17:11:38.380373+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654486657, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""uvkUoeSoreHFO9Xz2RavWt"", ""price"": ""0.00"", ""avgPrice"": ""117530.20000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.53020"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215498904}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:11:37.576537-07:00,2025-09-18T10:11:38.380373-07:00
+87,2025-09-18T17:12:08.462787+-00:00,2025-09-18T17:12:09.877080+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654487264, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""x6aYV5tQRbnTlf9CPbmyFG"", ""price"": ""0.00"", ""avgPrice"": ""117541.60000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.54160"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215530402}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:12:08.462787-07:00,2025-09-18T10:12:09.877080-07:00
+88,2025-09-18T17:12:27.130549+-00:00,2025-09-18T17:12:28.861613+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654487620, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""CdRuIT1KJgpvzKaRRNioN8"", ""price"": ""0.00"", ""avgPrice"": ""117518.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.51890"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215549389}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:12:27.130549-07:00,2025-09-18T10:12:28.861613-07:00
+89,2025-09-18T17:12:32.201304+-00:00,2025-09-18T17:12:34.181155+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654487721, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""kZwnXzhA11qL18KUTdMCi1"", ""price"": ""0.00"", ""avgPrice"": ""117546.10000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.54610"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215554512}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:12:32.201304-07:00,2025-09-18T10:12:34.181155-07:00
+90,2025-09-18T17:13:30.485654+-00:00,2025-09-18T17:13:31.974995+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654488499, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""9GZsHw2CNyha16Wc9OTwvx"", ""price"": ""0.00"", ""avgPrice"": ""117705.60000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.70560"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215612464}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:13:30.485654-07:00,2025-09-18T10:13:31.974995-07:00
+91,2025-09-18T17:15:03.733613+-00:00,2025-09-18T17:15:05.606241+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654490145, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""sXhmdAYmWJEHMrwrEnqzUF"", ""price"": ""0.00"", ""avgPrice"": ""117655.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.65590"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215706126}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:15:03.733613-07:00,2025-09-18T10:15:05.606241-07:00
+92,2025-09-18T17:15:27.634711+-00:00,2025-09-18T17:15:29.671920+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654490569, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""G3iHJkiSijhZIqyEOlmLwk"", ""price"": ""0.00"", ""avgPrice"": ""117639.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.63990"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215730169}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:15:27.634711-07:00,2025-09-18T10:15:29.671920-07:00
+93,2025-09-18T17:15:30.142395+-00:00,2025-09-18T17:15:31.620620+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654490596, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""Y1ew01HB3VP7q7r0HOdQMe"", ""price"": ""0.00"", ""avgPrice"": ""117824.00000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.82400"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215732147}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:15:30.142395-07:00,2025-09-18T10:15:31.620620-07:00
+94,2025-09-18T17:15:51.244509+-00:00,2025-09-18T17:15:52.702096+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654490989, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""LsjeZOqorlZnoRPurSZ0iA"", ""price"": ""0.00"", ""avgPrice"": ""117636.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.63640"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215753227}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:15:51.244509-07:00,2025-09-18T10:15:52.702096-07:00
+95,2025-09-18T17:16:07.353100+-00:00,2025-09-18T17:16:08.505010+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654491277, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""SX5osDm8sl2O07zqNsminV"", ""price"": ""0.00"", ""avgPrice"": ""117824.00000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.82400"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215769001}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:16:07.353100-07:00,2025-09-18T10:16:08.505010-07:00
+96,2025-09-18T17:16:08.509638+-00:00,2025-09-18T17:16:09.620062+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654491296, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""oBn0N8CIDBzApOXlNLbChZ"", ""price"": ""0.00"", ""avgPrice"": ""117634.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.63490"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215770147}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:16:08.509638-07:00,2025-09-18T10:16:09.620062-07:00
+97,2025-09-18T17:16:29.325323+-00:00,2025-09-18T17:16:30.431871+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654491659, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""lzRpSKWXQpHjhNvB995iDT"", ""price"": ""0.00"", ""avgPrice"": ""117824.00000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.82400"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215790960}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:16:29.325323-07:00,2025-09-18T10:16:30.431871-07:00
+98,2025-09-18T17:16:53.668980+-00:00,2025-09-18T17:16:55.407302+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654491902, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""siek9UBLklmlC4JoSAVBAV"", ""price"": ""0.00"", ""avgPrice"": ""117631.30000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.63130"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215815915}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:16:53.668980-07:00,2025-09-18T10:16:55.407302-07:00
+99,2025-09-18T17:17:21.830035+-00:00,2025-09-18T17:17:23.593581+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654492336, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""fn7RkqRakkLxTvGXIRnhvs"", ""price"": ""0.00"", ""avgPrice"": ""117677.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.67780"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215844093}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:17:21.830035-07:00,2025-09-18T10:17:23.593581-07:00
+100,2025-09-18T17:18:00.327356+-00:00,2025-09-18T17:18:01.404497+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654492512, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""ju6aDcRHlgA4GMoNgoaOiU"", ""price"": ""0.00"", ""avgPrice"": ""117634.60000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.63460"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215881918}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:18:00.327356-07:00,2025-09-18T10:18:01.404497-07:00
+101,2025-09-18T17:18:28.400888+-00:00,2025-09-18T17:18:29.981696+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654492635, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""ddIUjE1cKZstcrREQNrUFw"", ""price"": ""0.00"", ""avgPrice"": ""117634.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.63470"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215910507}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:18:28.400888-07:00,2025-09-18T10:18:29.981696-07:00
+102,2025-09-18T17:19:15.345321+-00:00,2025-09-18T17:19:17.034536+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654493280, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""rs01TlgbfRGwWRNdLMBRez"", ""price"": ""0.00"", ""avgPrice"": ""117652.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.65290"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215957557}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:19:15.345321-07:00,2025-09-18T10:19:17.034536-07:00
+103,2025-09-18T17:19:35.452898+-00:00,2025-09-18T17:19:36.579436+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654493647, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""yoZXiXAF5gw5EW5XuJJiCD"", ""price"": ""0.00"", ""avgPrice"": ""117660.50000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.66050"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215977109}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:19:35.452898-07:00,2025-09-18T10:19:36.579436-07:00
+104,2025-09-18T17:19:48.629735+-00:00,2025-09-18T17:19:50.388767+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654493882, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""00h9lnVxdZlg30yjHctXW2"", ""price"": ""0.00"", ""avgPrice"": ""117641.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.64180"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758215990878}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:19:48.629735-07:00,2025-09-18T10:19:50.388767-07:00
+105,2025-09-18T17:20:08.128536+-00:00,2025-09-18T17:20:09.549012+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654494240, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""PgcFKITiqtNgO6GxVc0mIO"", ""price"": ""0.00"", ""avgPrice"": ""117660.50000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.66050"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216010063}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:20:08.128536-07:00,2025-09-18T10:20:09.549012-07:00
+106,2025-09-18T17:20:32.638227+-00:00,2025-09-18T17:20:33.415509+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654494654, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""48QV9UJq8B1WmDORHEF61B"", ""price"": ""0.00"", ""avgPrice"": ""117637.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.63780"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216033946}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:20:32.638227-07:00,2025-09-18T10:20:33.415509-07:00
+107,2025-09-18T17:20:52.197109+-00:00,2025-09-18T17:20:53.958507+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654495129, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""GnAyJN3s4SwMvVhXdvJC26"", ""price"": ""0.00"", ""avgPrice"": ""117644.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.64470"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216054437}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:20:52.197109-07:00,2025-09-18T10:20:53.958507-07:00
+108,2025-09-18T17:22:01.591435+-00:00,2025-09-18T17:22:02.852794+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654496338, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""GLPVvraILOKckCl1UdFXgi"", ""price"": ""0.00"", ""avgPrice"": ""117638.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.63870"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216123375}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:22:01.591435-07:00,2025-09-18T10:22:02.852794-07:00
+109,2025-09-18T17:23:31.873666+-00:00,2025-09-18T17:23:33.326805+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654497960, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""Oj6cRIllg1lpNQB6CWlFWZ"", ""price"": ""0.00"", ""avgPrice"": ""117641.30000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.64130"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216213848}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:23:31.873666-07:00,2025-09-18T10:23:33.326805-07:00
+110,2025-09-18T17:23:54.255055+-00:00,2025-09-18T17:23:55.639472+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654498332, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""aUbRJaBezqNIZrIgzPkJD0"", ""price"": ""0.00"", ""avgPrice"": ""117635.10000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.63510"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216236169}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:23:54.255055-07:00,2025-09-18T10:23:55.639472-07:00
+111,2025-09-18T17:24:45.719469+-00:00,2025-09-18T17:24:47.543230+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654499361, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""N5VDn7nX5IdgvKkgsRmqsw"", ""price"": ""0.00"", ""avgPrice"": ""117642.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.64270"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216288066}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:24:45.719469-07:00,2025-09-18T10:24:47.543230-07:00
+112,2025-09-18T17:24:56.546091+-00:00,2025-09-18T17:24:58.153851+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654499536, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""QfQXMEJSRntoLsJwIGFg6R"", ""price"": ""0.00"", ""avgPrice"": ""117623.20000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.62320"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216298636}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:24:56.546091-07:00,2025-09-18T10:24:58.153851-07:00
+113,2025-09-18T17:25:42.161158+-00:00,2025-09-18T17:25:43.345373+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654500439, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""EhBsphrgY57ER0C9d28zXE"", ""price"": ""0.00"", ""avgPrice"": ""117601.60000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.60160"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216343876}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:25:42.161158-07:00,2025-09-18T10:25:43.345373-07:00
+114,2025-09-18T17:25:43.350073+-00:00,2025-09-18T17:25:44.464019+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654500478, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""WFWRSEUNuLiJzAYV00LJ6F"", ""price"": ""0.00"", ""avgPrice"": ""117601.60000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.60160"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216344987}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:25:43.350073-07:00,2025-09-18T10:25:44.464019-07:00
+115,2025-09-18T17:25:57.252960+-00:00,2025-09-18T17:25:58.516046+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654500698, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""Y5EOZLhF7LQDI8sRU6CH1m"", ""price"": ""0.00"", ""avgPrice"": ""117597.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.59770"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216358986}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:25:57.252960-07:00,2025-09-18T10:25:58.516046-07:00
+116,2025-09-18T17:27:04.303563+-00:00,2025-09-18T17:27:05.721664+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654501942, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""6tkSpXbFCnI2L4vdvW9pJI"", ""price"": ""0.00"", ""avgPrice"": ""117639.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.63940"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216426248}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:27:04.303563-07:00,2025-09-18T10:27:05.721664-07:00
+117,2025-09-18T17:27:34.826344+-00:00,2025-09-18T17:27:36.261633+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654502471, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""3c0OSlPR3l779lBivXhWR9"", ""price"": ""0.00"", ""avgPrice"": ""117578.20000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.57820"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216456777}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:27:34.826344-07:00,2025-09-18T10:27:36.261633-07:00
+118,2025-09-18T17:28:08.437785+-00:00,2025-09-18T17:28:09.631527+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654503203, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""UHKVQD87M2FHxLr7t3rA9P"", ""price"": ""0.00"", ""avgPrice"": ""117642.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.64290"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216490161}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:28:08.437785-07:00,2025-09-18T10:28:09.631527-07:00
+119,2025-09-18T17:28:52.227157+-00:00,2025-09-18T17:28:53.955176+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654503964, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""W5IiOtxKZciIyNohDb52AE"", ""price"": ""0.00"", ""avgPrice"": ""117566.20000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.56620"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216534461}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:28:52.227157-07:00,2025-09-18T10:28:53.955176-07:00
+120,2025-09-18T17:29:19.279353+-00:00,2025-09-18T17:29:21.187260+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654504568, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""WoWQgUjM4pUX13VMRwhhDZ"", ""price"": ""0.00"", ""avgPrice"": ""117577.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.57770"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216561715}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:29:19.279353-07:00,2025-09-18T10:29:21.187260-07:00
+121,2025-09-18T17:30:11.114643+-00:00,2025-09-18T17:30:12.822494+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654505599, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""rPkZUXirRvrWBYHA4VDHN9"", ""price"": ""0.00"", ""avgPrice"": ""117546.20000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.54620"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216613340}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:30:11.114643-07:00,2025-09-18T10:30:12.822494-07:00
+122,2025-09-18T17:30:36.454976+-00:00,2025-09-18T17:30:38.359575+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654506068, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""lMjOqWAG83Aot2G9naE6sf"", ""price"": ""0.00"", ""avgPrice"": ""117571.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.57170"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216638841}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:30:36.454976-07:00,2025-09-18T10:30:38.359575-07:00
+123,2025-09-18T17:31:16.584161+-00:00,2025-09-18T17:31:18.013195+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654506894, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""zWP4Ij4wqAmKqr0A2muNPI"", ""price"": ""0.00"", ""avgPrice"": ""117546.10000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.54610"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216678540}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:31:16.584161-07:00,2025-09-18T10:31:18.013195-07:00
+124,2025-09-18T17:31:26.441542+-00:00,2025-09-18T17:31:27.618542+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654507021, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""bUwmMsuN2KwoLnfdXj7Fvc"", ""price"": ""0.00"", ""avgPrice"": ""117560.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.56080"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216688152}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:31:26.441542-07:00,2025-09-18T10:31:27.618542-07:00
+125,2025-09-18T17:32:15.180595+-00:00,2025-09-18T17:32:16.893439+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654507963, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""wgP9KR12QoG3h5wgBvAh86"", ""price"": ""0.00"", ""avgPrice"": ""117545.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.54590"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216737413}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:32:15.180595-07:00,2025-09-18T10:32:16.893439-07:00
+126,2025-09-18T17:32:45.503074+-00:00,2025-09-18T17:32:47.012286+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654508315, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""lcSwu7bbbzVBOc779uq8IA"", ""price"": ""0.00"", ""avgPrice"": ""117566.10000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.56610"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216767533}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:32:45.503074-07:00,2025-09-18T10:32:47.012286-07:00
+127,2025-09-18T17:32:50.245381+-00:00,2025-09-18T17:32:51.423574+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654508384, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""CctIAuAGpF1NcVHEoVlSy2"", ""price"": ""0.00"", ""avgPrice"": ""117565.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.56570"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216771950}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:32:50.245381-07:00,2025-09-18T10:32:51.423574-07:00
+128,2025-09-18T17:33:01.272354+-00:00,2025-09-18T17:33:02.743304+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654508663, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""tbEv8zI7Oxv0VNJBrLCXxF"", ""price"": ""0.00"", ""avgPrice"": ""117566.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.56680"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216783275}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:33:01.272354-07:00,2025-09-18T10:33:02.743304-07:00
+129,2025-09-18T17:33:35.735253+-00:00,2025-09-18T17:33:37.555476+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654509308, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""3shLULZHomtUtjID3r1qiR"", ""price"": ""0.00"", ""avgPrice"": ""117565.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.56570"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216818075}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:33:35.735253-07:00,2025-09-18T10:33:37.555476-07:00
+130,2025-09-18T17:34:02.807920+-00:00,2025-09-18T17:34:04.652734+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654509843, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""59XexLmiQK6sug4mGzvuM0"", ""price"": ""0.00"", ""avgPrice"": ""117572.20000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.57220"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216845175}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:34:02.807920-07:00,2025-09-18T10:34:04.652734-07:00
+131,2025-09-18T17:34:08.334263+-00:00,2025-09-18T17:34:09.454243+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654509866, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""lccKKjVDgDeE3rKw2nX9BW"", ""price"": ""0.00"", ""avgPrice"": ""117566.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.56640"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216849975}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:34:08.334263-07:00,2025-09-18T10:34:09.454243-07:00
+132,2025-09-18T17:36:02.311460+-00:00,2025-09-18T17:36:03.453544+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654511859, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""0hil6R68Ly631OCu40L3xl"", ""price"": ""0.00"", ""avgPrice"": ""117572.20000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.57220"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216963943}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:36:02.311460-07:00,2025-09-18T10:36:03.453544-07:00
+133,2025-09-18T17:36:04.460694+-00:00,2025-09-18T17:36:05.889186+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654511893, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""rz6CXvMmkU1i7WBJ465ES1"", ""price"": ""0.00"", ""avgPrice"": ""117553.50000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.55350"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758216966418}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:36:04.460694-07:00,2025-09-18T10:36:05.889186-07:00
+134,2025-09-18T17:37:22.446809+-00:00,2025-09-18T17:37:23.608547+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654513337, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""FhIToVwtIHBJtTpA2z5Aqm"", ""price"": ""0.00"", ""avgPrice"": ""117572.20000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.57220"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217044135}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:37:22.446809-07:00,2025-09-18T10:37:23.608547-07:00
+135,2025-09-18T17:37:28.317061+-00:00,2025-09-18T17:37:30.081208+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654513499, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""2JOgyxWgaJ80FrAbC6HCUr"", ""price"": ""0.00"", ""avgPrice"": ""117538.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.53880"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217050605}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:37:28.317061-07:00,2025-09-18T10:37:30.081208-07:00
+136,2025-09-18T17:37:32.440474+-00:00,2025-09-18T17:37:32.918529+-00:00,buy,USD1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: USD1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""USD1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T10:37:32.440474-07:00,2025-09-18T10:37:32.918529-07:00
+137,2025-09-18T17:37:38.517464+-00:00,2025-09-18T17:37:38.921113+-00:00,buy,USD1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: USD1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""USD1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T10:37:38.517464-07:00,2025-09-18T10:37:38.921113-07:00
+138,2025-09-18T17:37:44.555397+-00:00,2025-09-18T17:37:45.240509+-00:00,buy,USD1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: USD1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""USD1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T10:37:44.555397-07:00,2025-09-18T10:37:45.240509-07:00
+139,2025-09-18T17:37:50.914838+-00:00,2025-09-18T17:37:51.805840+-00:00,buy,USD1,1.0,,market,,,,error,500: Trade execution error: 400: Unknown futures symbol: USD1,,"{
+  ""action"": ""buy"",
+  ""symbol"": ""USD1"",
+  ""quantity"": 1,
+  ""order_type"": ""market""
+}",2025-09-18T10:37:50.914838-07:00,2025-09-18T10:37:51.805840-07:00
+140,2025-09-18T17:38:01.376729+-00:00,2025-09-18T17:38:03.165120+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654514023, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""si5HE927RPktv6zgoRGzXZ"", ""price"": ""0.00"", ""avgPrice"": ""117538.30000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.53830"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217083685}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:38:01.376729-07:00,2025-09-18T10:38:03.165120-07:00
+141,2025-09-18T17:38:03.169883+-00:00,2025-09-18T17:38:04.827436+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654514066, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""cJ8eNQ0VetkHtgIJQvwxQM"", ""price"": ""0.00"", ""avgPrice"": ""117534.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.53490"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217085352}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:38:03.169883-07:00,2025-09-18T10:38:04.827436-07:00
+142,2025-09-18T17:38:09.223033+-00:00,2025-09-18T17:38:10.757122+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654514194, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""ZyA73x6O9HUjjmYQPfyI6K"", ""price"": ""0.00"", ""avgPrice"": ""117539.10000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.53910"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217091285}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:38:09.223033-07:00,2025-09-18T10:38:10.757122-07:00
+143,2025-09-18T17:38:40.345332+-00:00,2025-09-18T17:38:42.045444+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654514734, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""pfO7hquWp0vtZ8nrTyAiLb"", ""price"": ""0.00"", ""avgPrice"": ""117531.30000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.53130"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217122558}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:38:40.345332-07:00,2025-09-18T10:38:42.045444-07:00
+144,2025-09-18T17:39:06.674659+-00:00,2025-09-18T17:39:08.447486+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654515270, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""EhxkzaWxYb7A29YffJWedy"", ""price"": ""0.00"", ""avgPrice"": ""117540.00000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.54000"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217148953}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:39:06.674659-07:00,2025-09-18T10:39:08.447486-07:00
+145,2025-09-18T17:40:34.347760+-00:00,2025-09-18T17:40:35.752279+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654516926, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""vRMnA8nlAlQEI1h7u6fs47"", ""price"": ""0.00"", ""avgPrice"": ""117432.50000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.43250"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217236280}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:40:34.347760-07:00,2025-09-18T10:40:35.752279-07:00
+146,2025-09-18T17:40:57.483517+-00:00,2025-09-18T17:40:58.867409+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654517355, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""RlZgvhnTFotnZK45mEmia9"", ""price"": ""0.00"", ""avgPrice"": ""117442.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.44270"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217259391}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:40:57.483517-07:00,2025-09-18T10:40:58.867409-07:00
+147,2025-09-18T17:41:10.199086+-00:00,2025-09-18T17:41:11.919450+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654517593, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""dB5UJgxGt0V0grTfFemGkc"", ""price"": ""0.00"", ""avgPrice"": ""117420.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.42070"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217272440}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:41:10.199086-07:00,2025-09-18T10:41:11.919450-07:00
+148,2025-09-18T17:41:46.351072+-00:00,2025-09-18T17:41:47.712758+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654518310, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""C0k2D5MJvMji27RCal6Tuf"", ""price"": ""0.00"", ""avgPrice"": ""117430.00000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.43000"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217308242}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:41:46.351072-07:00,2025-09-18T10:41:47.712758-07:00
+149,2025-09-18T17:42:21.691294+-00:00,2025-09-18T17:42:23.457590+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654518934, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""QmPAFJeprLzsSDJSqx4Qzm"", ""price"": ""0.00"", ""avgPrice"": ""117409.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.40990"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217343974}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:42:21.691294-07:00,2025-09-18T10:42:23.457590-07:00
+150,2025-09-18T17:42:41.387789+-00:00,2025-09-18T17:42:43.382146+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654519296, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""3S9IMUZ5F2JkGBqxNftoe7"", ""price"": ""0.00"", ""avgPrice"": ""117420.00000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.42000"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217363910}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:42:41.387789-07:00,2025-09-18T10:42:43.382146-07:00
+151,2025-09-18T17:44:06.208209+-00:00,2025-09-18T17:44:08.117581+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654520777, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""9zqX0UzkkiNOlmQpJ28C6B"", ""price"": ""0.00"", ""avgPrice"": ""117407.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.40740"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217448625}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:44:06.208209-07:00,2025-09-18T10:44:08.117581-07:00
+152,2025-09-18T17:45:22.308084+-00:00,2025-09-18T17:45:24.104240+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654522360, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""c3Yu04RRagsVNKjJPrIofg"", ""price"": ""0.00"", ""avgPrice"": ""117433.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.43370"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217524625}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:45:22.308084-07:00,2025-09-18T10:45:24.104240-07:00
+153,2025-09-18T17:45:52.289068+-00:00,2025-09-18T17:45:54.154354+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654522953, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""VbOFgRsqqc7ozu1HkdcZy0"", ""price"": ""0.00"", ""avgPrice"": ""117433.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.43340"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217554683}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:45:52.289068-07:00,2025-09-18T10:45:54.154354-07:00
+154,2025-09-18T17:46:03.368187+-00:00,2025-09-18T17:46:04.814563+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654523144, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""5R2nHvqiZuZD6pHdWIpG2C"", ""price"": ""0.00"", ""avgPrice"": ""117440.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.44080"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217565298}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:46:03.368187-07:00,2025-09-18T10:46:04.814563-07:00
+155,2025-09-18T17:46:22.243515+-00:00,2025-09-18T17:46:23.710554+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654523480, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""IqZFBHjZtcM8T6IOqOCpuY"", ""price"": ""0.00"", ""avgPrice"": ""117433.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.43340"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217584157}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:46:22.243515-07:00,2025-09-18T10:46:23.710554-07:00
+156,2025-09-18T17:46:40.747946+-00:00,2025-09-18T17:46:42.483035+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654523821, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""HySSNcHHWILnnhMi3Le6Kj"", ""price"": ""0.00"", ""avgPrice"": ""117444.20000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.44420"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217603012}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:46:40.747946-07:00,2025-09-18T10:46:42.483035-07:00
+157,2025-09-18T17:47:06.314676+-00:00,2025-09-18T17:47:07.117713+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654524289, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""QxVkTccgWyhArutOgBACGT"", ""price"": ""0.00"", ""avgPrice"": ""117433.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.43340"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217627629}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:47:06.314676-07:00,2025-09-18T10:47:07.117713-07:00
+158,2025-09-18T17:47:35.192166+-00:00,2025-09-18T17:47:36.281079+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654524639, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""NWXu7uwcT2Ld7qXmFd4crv"", ""price"": ""0.00"", ""avgPrice"": ""117449.60000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.44960"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217656811}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:47:35.192166-07:00,2025-09-18T10:47:36.281079-07:00
+159,2025-09-18T17:47:40.293729+-00:00,2025-09-18T17:47:41.799540+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654524649, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""JgCXylLtx3Er8tC1xgR5RT"", ""price"": ""0.00"", ""avgPrice"": ""117433.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.43340"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217662320}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:47:40.293729-07:00,2025-09-18T10:47:41.799540-07:00
+160,2025-09-18T17:48:43.210842+-00:00,2025-09-18T17:48:44.339732+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654525674, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""c3kZTlfXQXHnxRtMOw7xzm"", ""price"": ""0.00"", ""avgPrice"": ""117453.60000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.45360"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217724869}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:48:43.210842-07:00,2025-09-18T10:48:44.339732-07:00
+161,2025-09-18T17:49:01.396697+-00:00,2025-09-18T17:49:02.530662+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654526025, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""cFq4xFW4GhRxa5EhOF9cSc"", ""price"": ""0.00"", ""avgPrice"": ""117440.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.44040"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217743063}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:49:01.396697-07:00,2025-09-18T10:49:02.530662-07:00
+162,2025-09-18T17:49:21.612180+-00:00,2025-09-18T17:49:23.029600+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654526349, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""ej1xweWBBRwFgIlMIVazlP"", ""price"": ""0.00"", ""avgPrice"": ""117453.60000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.45360"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217763556}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:49:21.612180-07:00,2025-09-18T10:49:23.029600-07:00
+163,2025-09-18T17:50:33.488577+-00:00,2025-09-18T17:50:34.934202+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654527168, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""dKi2NnrlLBnzYipwYovQ8y"", ""price"": ""0.00"", ""avgPrice"": ""117439.50000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.43950"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217835433}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:50:33.488577-07:00,2025-09-18T10:50:34.934202-07:00
+164,2025-09-18T17:50:36.689659+-00:00,2025-09-18T17:50:38.114163+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654527224, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""GjcsUgZ5EYMKP0oLPpe8LE"", ""price"": ""0.00"", ""avgPrice"": ""117459.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.45940"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217838643}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:50:36.689659-07:00,2025-09-18T10:50:38.114163-07:00
+165,2025-09-18T17:50:38.253329+-00:00,2025-09-18T17:50:39.637637+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654527255, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""P8gA4ThtxSWNQzGUgeyTF1"", ""price"": ""0.00"", ""avgPrice"": ""117439.50000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.43950"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217840167}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:50:38.253329-07:00,2025-09-18T10:50:39.637637-07:00
+166,2025-09-18T17:51:10.262610+-00:00,2025-09-18T17:51:11.442349+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654527690, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""31GcAvuDTHrTmRYjPKoFkh"", ""price"": ""0.00"", ""avgPrice"": ""117458.30000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.45830"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217871965}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:51:10.262610-07:00,2025-09-18T10:51:11.442349-07:00
+167,2025-09-18T17:51:24.572523+-00:00,2025-09-18T17:51:25.974925+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654527948, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""A8jG0o6RNlRExq8gaxiO5F"", ""price"": ""0.00"", ""avgPrice"": ""117455.60000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.45560"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217886503}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:51:24.572523-07:00,2025-09-18T10:51:25.974925-07:00
+168,2025-09-18T17:51:39.811236+-00:00,2025-09-18T17:51:41.555467+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654528124, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""WSM5klbKMplZUDpmHl623Y"", ""price"": ""0.00"", ""avgPrice"": ""117459.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.45980"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217902078}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:51:39.811236-07:00,2025-09-18T10:51:41.555467-07:00
+169,2025-09-18T17:52:21.999546+-00:00,2025-09-18T17:52:23.729324+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654528755, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""OBW7aI5afPWbblnl4uNfD5"", ""price"": ""0.00"", ""avgPrice"": ""117454.50000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.45450"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217944258}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:52:21.999546-07:00,2025-09-18T10:52:23.729324-07:00
+170,2025-09-18T17:53:11.519983+-00:00,2025-09-18T17:53:13.254017+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654529573, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""2cVl97gGUVeyfLZXoW9aSX"", ""price"": ""0.00"", ""avgPrice"": ""117468.00000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.46800"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758217993779}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:53:11.519983-07:00,2025-09-18T10:53:13.254017-07:00
+171,2025-09-18T17:54:34.086917+-00:00,2025-09-18T17:54:35.463617+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654530829, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""4MYQlRrLSk4IPjbhhKjyZz"", ""price"": ""0.00"", ""avgPrice"": ""117460.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.46090"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758218075994}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:54:34.086917-07:00,2025-09-18T10:54:35.463617-07:00
+172,2025-09-18T17:55:43.331633+-00:00,2025-09-18T17:55:45.083733+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654532112, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""fNr4lcQEyw3WIJnOLULvys"", ""price"": ""0.00"", ""avgPrice"": ""117532.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.53290"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758218145609}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:55:43.331633-07:00,2025-09-18T10:55:45.083733-07:00
+173,2025-09-18T17:55:53.262385+-00:00,2025-09-18T17:55:55.017195+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654532286, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""OarhWgLEbVqM013HWw7irq"", ""price"": ""0.00"", ""avgPrice"": ""117515.20000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.51520"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758218155545}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:55:53.262385-07:00,2025-09-18T10:55:55.017195-07:00
+174,2025-09-18T17:56:06.233786+-00:00,2025-09-18T17:56:07.692074+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654532525, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""KB7m2VC8iT8EYUa58MsYLC"", ""price"": ""0.00"", ""avgPrice"": ""117532.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.53290"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758218168222}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:56:06.233786-07:00,2025-09-18T10:56:07.692074-07:00
+175,2025-09-18T17:56:10.142296+-00:00,2025-09-18T17:56:11.602370+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654532569, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""f3zzAUISEGrVE3OKYdbyxM"", ""price"": ""0.00"", ""avgPrice"": ""117512.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.51270"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758218172125}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:56:10.142296-07:00,2025-09-18T10:56:11.602370-07:00
+176,2025-09-18T17:56:11.606137+-00:00,2025-09-18T17:56:12.992188+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654532623, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""hdRwNIlhIoyCcvQ9nHFz2h"", ""price"": ""0.00"", ""avgPrice"": ""117532.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.53290"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758218173522}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:56:11.606137-07:00,2025-09-18T10:56:12.992188-07:00
+177,2025-09-18T17:56:12.996720+-00:00,2025-09-18T17:56:13.997904+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654532651, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""7c7kIq0zuI4Y8nXjizVzVo"", ""price"": ""0.00"", ""avgPrice"": ""117512.60000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.51260"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758218174521}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:56:12.996720-07:00,2025-09-18T10:56:13.997904-07:00
+178,2025-09-18T17:56:14.002446+-00:00,2025-09-18T17:56:15.225243+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654532655, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""KTIfQKzRezkKmDkcIDUGp7"", ""price"": ""0.00"", ""avgPrice"": ""117532.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.53290"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758218175760}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:56:14.002446-07:00,2025-09-18T10:56:15.225243-07:00
+179,2025-09-18T17:56:19.311830+-00:00,2025-09-18T17:56:20.461207+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654532761, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""1S7es0vy0TpyESGkhWAO9E"", ""price"": ""0.00"", ""avgPrice"": ""117511.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.51190"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758218180990}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:56:19.311830-07:00,2025-09-18T10:56:20.461207-07:00
+180,2025-09-18T17:56:54.167697+-00:00,2025-09-18T17:56:54.978029+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654533487, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""Sun8w1Crb9DcyeG6F6weds"", ""price"": ""0.00"", ""avgPrice"": ""117515.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.51540"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758218215491}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:56:54.167697-07:00,2025-09-18T10:56:54.978029-07:00
+181,2025-09-18T17:57:14.264008+-00:00,2025-09-18T17:57:16.049701+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654533840, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""CfaGNgxLGyvMlPztYVxALU"", ""price"": ""0.00"", ""avgPrice"": ""117504.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.50480"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758218236563}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:57:14.264008-07:00,2025-09-18T10:57:16.049701-07:00
+182,2025-09-18T17:58:30.511065+-00:00,2025-09-18T17:58:31.920999+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654535140, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""sqgIkJooyfDFq8xvyqldrg"", ""price"": ""0.00"", ""avgPrice"": ""117515.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.51540"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758218312451}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T10:58:30.511065-07:00,2025-09-18T10:58:31.920999-07:00
+183,2025-09-18T18:00:05.382466+-00:00,2025-09-18T18:00:06.783525+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654536913, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""3SsngQyBMPXuQ11Kp33Saz"", ""price"": ""0.00"", ""avgPrice"": ""117529.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.52940"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758218407313}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T11:00:05.382466-07:00,2025-09-18T11:00:06.783525-07:00
+184,2025-09-18T18:00:38.455476+-00:00,2025-09-18T18:00:40.387833+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654537492, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""PH5zg509aYmXsnG9EY0bzo"", ""price"": ""0.00"", ""avgPrice"": ""117530.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.53070"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758218440918}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T11:00:38.455476-07:00,2025-09-18T11:00:40.387833-07:00
+185,2025-09-18T18:01:07.125065+-00:00,2025-09-18T18:01:08.808788+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654537974, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""vNlv3IITDoQFg3VqhU864z"", ""price"": ""0.00"", ""avgPrice"": ""117525.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.52570"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758218469342}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T11:01:07.125065-07:00,2025-09-18T11:01:08.808788-07:00
+186,2025-09-18T18:01:37.340969+-00:00,2025-09-18T18:01:38.767189+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654538553, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""KCui6cqUAxxub9VHPqxQZO"", ""price"": ""0.00"", ""avgPrice"": ""117527.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.52780"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758218499289}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T11:01:37.340969-07:00,2025-09-18T11:01:38.767189-07:00
+187,2025-09-18T18:01:45.869480+-00:00,2025-09-18T18:01:47.610623+-00:00,sell,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654538671, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""RYIH14ondU08dra3ICmQuu"", ""price"": ""0.00"", ""avgPrice"": ""117515.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.51580"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""SELL"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758218508134}","{
+  ""action"": ""sell"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T11:01:45.869480-07:00,2025-09-18T11:01:47.610623-07:00
+188,2025-09-18T18:02:52.699337+-00:00,2025-09-18T18:02:54.147421+-00:00,buy,BTCUSDT,0.0002,0.001,market,,,,success,,"{""orderId"": 5654539891, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""jqsH0a4de6Q12ZvkRSQV6Q"", ""price"": ""0.00"", ""avgPrice"": ""117527.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.52780"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758218574622}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.0002,
+  ""order_type"": ""market""
+}",2025-09-18T11:02:52.699337-07:00,2025-09-18T11:02:54.147421-07:00
+189,2025-09-18T18:57:29.782265+-00:00,2025-09-18T18:57:31.320326+-00:00,buy,BTCUSDT,0.0001,0.001,market,,,,success,,"{""orderId"": 5654590666, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""XMpy1Shz1AKFPEOUrkD4oS"", ""price"": ""0.00"", ""avgPrice"": ""117776.60000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.77660"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758221851854}","{""action"":""buy"",""symbol"":""BTCUSDT.P"",""price"":117811.7,""quantity"":0.0001,""order_type"":""market"",""time"":""2025-09-18T18:57:29Z""}",2025-09-18T11:57:29.782265-07:00,2025-09-18T11:57:31.320326-07:00
+190,2025-09-18T18:58:03.130132+-00:00,2025-09-18T18:58:04.834979+-00:00,buy,BTCUSDT,0.0001,0.001,market,,,,success,,"{""orderId"": 5654591265, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""dtnUT4fp0GS1bZpA8Pnm33"", ""price"": ""0.00"", ""avgPrice"": ""117778.70000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.77870"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758221885350}","{""action"":""buy"",""symbol"":""BTCUSDT.P"",""price"":117802.6,""quantity"":0.0001,""order_type"":""market"",""time"":""2025-09-18T18:58:03Z""}",2025-09-18T11:58:03.130132-07:00,2025-09-18T11:58:04.834979-07:00
+191,2025-09-18T18:58:39.548539+-00:00,2025-09-18T18:58:41.256524+-00:00,buy,BTCUSDT,0.0001,0.001,market,,,,success,,"{""orderId"": 5654591532, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""6K1bZqqiLDi5RNBjnWkAPK"", ""price"": ""0.00"", ""avgPrice"": ""117770.00000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""117.77000"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758221921796}","{""action"":""buy"",""symbol"":""BTCUSDT.P"",""price"":117790.7,""quantity"":0.0001,""order_type"":""market"",""time"":""2025-09-18T18:58:39Z""}",2025-09-18T11:58:39.548539-07:00,2025-09-18T11:58:41.256524-07:00
+192,2025-09-19T10:46:33.973006+-00:00,2025-09-19T10:46:35.242064+-00:00,buy,BTCUSDT,1e-05,0.001,market,,,,success,,"{""orderId"": 5655337789, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""Mwq92XSimYbnGocNc74ipS"", ""price"": ""0.00"", ""avgPrice"": ""116451.20000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""116.45120"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758278797431}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.00001,
+  ""order_type"": ""market""  
+}",2025-09-19T03:46:33.973006-07:00,2025-09-19T03:46:35.242064-07:00
+193,2025-09-19T10:51:31.639123+-00:00,2025-09-19T10:51:32.824149+-00:00,buy,BTCUSDT,1e-05,0.001,market,,,,success,,"{""orderId"": 5655340230, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""2AHbIhVzzcCjcoKdS8yaCt"", ""price"": ""0.00"", ""avgPrice"": ""116467.10000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""116.46710"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758279095018}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.00001,
+  ""order_type"": ""market""  
+}",2025-09-19T03:51:31.639123-07:00,2025-09-19T03:51:32.824149-07:00
+194,2025-09-19T10:51:46.928559+-00:00,2025-09-19T10:51:48.352799+-00:00,buy,BTCUSDT,1e-05,0.001,market,,,,success,,"{""orderId"": 5655340302, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""dpygPYRW9OGJd6XRY4eNLz"", ""price"": ""0.00"", ""avgPrice"": ""116467.10000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""116.46710"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758279110550}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.00001,
+  ""order_type"": ""market""  
+}",2025-09-19T03:51:46.928559-07:00,2025-09-19T03:51:48.352799-07:00
+195,2025-09-19T10:51:48.358607+-00:00,2025-09-19T10:51:49.048440+-00:00,buy,BTCUSDT,1e-05,0.001,market,,,,success,,"{""orderId"": 5655340305, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""4l01poMvTHYwqSXZiKrYdK"", ""price"": ""0.00"", ""avgPrice"": ""116467.10000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""116.46710"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758279111239}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.00001,
+  ""order_type"": ""market""  
+}",2025-09-19T03:51:48.358607-07:00,2025-09-19T03:51:49.048440-07:00
+196,2025-09-19T10:51:49.052976+-00:00,2025-09-19T10:51:50.169199+-00:00,buy,BTCUSDT,1e-05,0.001,market,,,,success,,"{""orderId"": 5655340309, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""wcjaTicIbC2lMzuuP0Ni9F"", ""price"": ""0.00"", ""avgPrice"": ""116436.40000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""116.43640"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758279112359}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.00001,
+  ""order_type"": ""market""  
+}",2025-09-19T03:51:49.052976-07:00,2025-09-19T03:51:50.169199-07:00
+197,2025-09-19T10:52:30.078524+-00:00,2025-09-19T10:52:30.878755+-00:00,buy,BTCUSDT,1e-05,0.001,market,,,,success,,"{""orderId"": 5655340478, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""fgvncFrkJhnyH6x6KeUIiy"", ""price"": ""0.00"", ""avgPrice"": ""116447.10000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""116.44710"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758279153070}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.00001,
+  ""order_type"": ""market""  
+}",2025-09-19T03:52:30.078524-07:00,2025-09-19T03:52:30.878755-07:00
+198,2025-09-19T10:53:10.035877+-00:00,2025-09-19T10:53:10.824320+-00:00,buy,BTCUSDT,1e-05,0.001,market,,,,success,,"{""orderId"": 5655340650, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""ioW7IFs9O2qHeZaRwWMssM"", ""price"": ""0.00"", ""avgPrice"": ""116449.00000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""116.44900"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758279193011}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.00001,
+  ""order_type"": ""market""  
+}",2025-09-19T03:53:10.035877-07:00,2025-09-19T03:53:10.824320-07:00
+199,2025-09-19T10:53:12.560617+-00:00,2025-09-19T10:53:13.593209+-00:00,buy,BTCUSDT,0.001,0.001,market,,,,success,,"{""orderId"": 5655340659, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""oqx7TfjRpvahEEfkQ8MKMq"", ""price"": ""0.00"", ""avgPrice"": ""116454.80000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""116.45480"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758279195788}","{""action"":""buy"",""symbol"":""BTCUSDT"",""quantity"":0.001}",2025-09-19T03:53:12.560617-07:00,2025-09-19T03:53:13.593209-07:00
+200,2025-09-19T10:53:13.610632+-00:00,2025-09-19T10:53:14.408363+-00:00,buy,BTCUSDT,1e-05,0.001,market,,,,success,,"{""orderId"": 5655340663, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""SixNdumF4b9XNMqDN3HFDV"", ""price"": ""0.00"", ""avgPrice"": ""116454.90000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""116.45490"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758279196600}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.00001,
+  ""order_type"": ""market""  
+}",2025-09-19T03:53:13.610632-07:00,2025-09-19T03:53:14.408363-07:00
+201,2025-09-19T10:54:08.733623+-00:00,2025-09-19T10:54:10.583401+-00:00,buy,BTCUSDT,1e-05,0.001,market,,,,success,,"{""orderId"": 5655340914, ""symbol"": ""BTCUSDT"", ""status"": ""FILLED"", ""clientOrderId"": ""bTv1sXIu7P7tYPH4bQdlrs"", ""price"": ""0.00"", ""avgPrice"": ""116466.50000"", ""origQty"": ""0.001"", ""executedQty"": ""0.001"", ""cumQty"": ""0.001"", ""cumQuote"": ""116.46650"", ""timeInForce"": ""GTC"", ""type"": ""MARKET"", ""reduceOnly"": false, ""closePosition"": false, ""side"": ""BUY"", ""positionSide"": ""BOTH"", ""stopPrice"": ""0.00"", ""workingType"": ""CONTRACT_PRICE"", ""priceProtect"": false, ""origType"": ""MARKET"", ""priceMatch"": ""NONE"", ""selfTradePreventionMode"": ""EXPIRE_MAKER"", ""goodTillDate"": 0, ""updateTime"": 1758279252778}","{
+  ""action"": ""buy"",
+  ""symbol"": ""BTCUSDT.P"",
+  ""quantity"": 0.00001,
+  ""order_type"": ""market""  
+}",2025-09-19T03:54:08.733623-07:00,2025-09-19T03:54:10.583401-07:00
